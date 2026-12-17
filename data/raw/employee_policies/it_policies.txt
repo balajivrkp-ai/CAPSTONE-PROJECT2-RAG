@@ -1,0 +1,80 @@
+ABC TECHNOLOGIES - IT POLICIES
+Version 2.7 | Effective Date: February 1, 2026 | Owner: Information Technology & Security Team
+
+SECTION 1: ACCEPTABLE USE POLICY
+1.1 Scope
+This policy applies to all employees, contractors, and visitors who use ABC-owned systems, networks, devices, or data. Company IT resources are provided primarily for business use. Limited, reasonable personal use is permitted as long as it does not interfere with work, violate laws, or compromise security.
+
+1.2 Prohibited Activities
+Users must not: install unauthorized software, access or distribute illegal or offensive content, attempt to bypass security controls, use company resources for cryptocurrency mining, share account credentials, or connect unapproved personal storage devices to company laptops.
+
+1.3 Monitoring
+ABC reserves the right to monitor network traffic, email, and device activity on company systems for security and compliance purposes. Employees should have no expectation of privacy when using company resources.
+
+SECTION 2: ACCOUNT AND PASSWORD SECURITY
+2.1 Password Requirements
+- Minimum length of 14 characters
+- Must include uppercase, lowercase, numbers, and a special character
+- Passwords expire every 180 days
+- Previous 10 passwords cannot be reused
+- Use of the company-approved password manager (Bitwarden) is mandatory
+
+2.2 Multi-Factor Authentication (MFA)
+MFA is required for email, VPN, cloud consoles, source code repositories, and all administrative systems. Approved methods include authenticator apps and hardware security keys. SMS-based codes are allowed only as a fallback.
+
+2.3 Account Lockout
+Accounts are locked after 5 failed login attempts. Users can unlock their account through the self-service portal or by contacting the IT Helpdesk.
+
+SECTION 3: DEVICES AND EQUIPMENT
+3.1 Company Laptops
+New employees receive a laptop on their first day. Devices are refreshed every 3 years. Laptops must have full-disk encryption enabled, an endpoint protection agent installed, and automatic updates turned on. Users must lock their screen when stepping away.
+
+3.2 Bring Your Own Device (BYOD)
+Personal smartphones may be used to access email and chat only after enrolling in the Mobile Device Management (MDM) system. Enrolled devices must have a screen lock, be on a supported OS version, and allow ABC to remotely wipe corporate data. Personal laptops may not be used to access production systems or customer data.
+
+3.3 Lost or Stolen Devices
+Lost or stolen devices must be reported to the IT Helpdesk and the Security team within 2 hours of discovery. IT will remotely lock and wipe the device. Failure to report promptly may result in disciplinary action.
+
+SECTION 4: NETWORK AND REMOTE ACCESS
+4.1 VPN
+Employees working outside the office must connect to the corporate VPN when accessing internal tools, databases, or staging environments. Split tunneling is disabled by default.
+
+4.2 Wi-Fi
+Employees should use the "ABC-Secure" network in offices. The "ABC-Guest" network is for visitors only and is isolated from internal resources. Public Wi-Fi must never be used for company work without the VPN.
+
+SECTION 5: DATA PROTECTION
+5.1 Data Classification
+- Public: Information approved for external release, such as marketing material.
+- Internal: General business information not intended for the public, such as internal memos.
+- Confidential: Sensitive business data such as financial results, contracts, and source code.
+- Restricted: Highly sensitive data such as customer personal data, credentials, and health records.
+
+5.2 Handling Rules
+Confidential and Restricted data must be encrypted in transit and at rest. Restricted data must never be sent through personal email, consumer messaging apps, or personal cloud storage. Data may only be shared externally with a signed NDA and manager approval.
+
+5.3 Data Retention
+Email is retained for 3 years. Financial records are retained for 7 years. Customer data is retained for the duration of the contract plus 12 months. Backups are encrypted and retained for 90 days.
+
+SECTION 6: SOFTWARE AND CLOUD SERVICES
+6.1 Software Requests
+Requests for new software must be submitted via the IT Service Portal. IT will review security, licensing, and cost within 5 business days. Using unapproved "shadow IT" tools with company data is prohibited.
+
+6.2 Approved Tools
+Standard tools include Google Workspace for email and documents, Slack for chat, Zoom for meetings, Jira for project tracking, GitHub for code, and 1Password-alternative Bitwarden for password management.
+
+SECTION 7: EMAIL AND PHISHING
+7.1 Phishing Awareness
+Employees must complete annual security awareness training and quarterly phishing simulations. Suspicious emails should be reported using the "Report Phishing" button in the email client. Never click unknown links or open unexpected attachments.
+
+7.2 Email Use
+Company email must not be used to send chain letters, spam, or personal commercial promotions. Mass emails to more than 200 recipients require Communications team approval.
+
+SECTION 8: INCIDENT RESPONSE
+8.1 Reporting
+Any suspected security incident, including malware, unauthorized access, or data leaks, must be reported immediately to security@abctech.example or via the 24/7 Security Hotline at extension 9111.
+
+8.2 Response Process
+The Security team follows five stages: Identify, Contain, Eradicate, Recover, and Review. Critical incidents are escalated to the CISO within 1 hour. Where required by law, affected customers and regulators will be notified within 72 hours.
+
+SECTION 9: SUPPORT
+IT Helpdesk hours: Monday to Friday, 8:00 AM to 8:00 PM. Email: helpdesk@abctech.example. Target response times: Critical issues within 1 hour, High within 4 hours, Normal within 1 business day, Low within 3 business days.

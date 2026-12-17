@@ -1,0 +1,77 @@
+ABC TECHNOLOGIES - HR HANDBOOK
+Version 3.2 | Effective Date: January 1, 2026 | Owner: Human Resources Department
+
+SECTION 1: INTRODUCTION
+1.1 Purpose
+This handbook describes the employment policies, practices, and expectations at ABC Technologies. It applies to all full-time, part-time, and fixed-term employees. It does not create a contract of employment. ABC reserves the right to update this handbook at any time, and employees will be notified of material changes by email.
+
+1.2 Equal Opportunity Employment
+ABC Technologies is an equal opportunity employer. We do not discriminate on the basis of race, color, religion, gender, gender identity, sexual orientation, national origin, age, disability, marital status, or any other characteristic protected by law. This applies to hiring, promotion, compensation, training, and termination.
+
+SECTION 2: EMPLOYMENT BASICS
+2.1 Employment Categories
+- Full-time: Employees scheduled to work 40 hours per week. Eligible for all benefits.
+- Part-time: Employees scheduled to work fewer than 30 hours per week. Eligible for limited benefits.
+- Fixed-term: Employees hired for a defined project or period, typically 3 to 24 months.
+- Interns: Temporary positions lasting up to 6 months, not eligible for benefits except paid holidays.
+
+2.2 Probation Period
+All new full-time employees serve a 90-day probation period. During this time, performance and cultural fit are evaluated. Either party may end employment with 7 days' notice during probation. A formal review takes place at day 30, day 60, and day 90.
+
+2.3 Working Hours
+Standard working hours are 9:00 AM to 6:00 PM, Monday through Friday, with a one-hour unpaid lunch break. Core collaboration hours are 11:00 AM to 4:00 PM local time, during which employees are expected to be available. Flexible start times between 8:00 AM and 10:00 AM are permitted with manager approval.
+
+2.4 Remote and Hybrid Work
+ABC follows a hybrid model. Employees are expected to work from the office at least 3 days per week unless their role is designated fully remote. Remote work requests from another city or country require written approval from the department head and HR at least 30 days in advance. Employees working remotely must have a secure, reliable internet connection and a suitable workspace.
+
+SECTION 3: LEAVE POLICIES
+3.1 Annual Leave
+Full-time employees receive 24 days of paid annual leave per calendar year, accrued monthly at 2 days per month. Up to 10 unused days may be carried forward to the next year; any excess expires on March 31. Leave requests should be submitted through the HR portal at least 2 weeks in advance for absences longer than 3 days.
+
+3.2 Sick Leave
+Employees receive 12 days of paid sick leave per year. A medical certificate is required for sick leave exceeding 3 consecutive days. Sick leave does not carry over to the next year.
+
+3.3 Parental Leave
+- Maternity leave: 26 weeks of paid leave.
+- Paternity leave: 8 weeks of paid leave, which may be taken within the first 12 months after birth or adoption.
+- Adoption leave: 12 weeks of paid leave for the primary caregiver.
+Employees must notify HR at least 8 weeks before the expected start of parental leave where possible.
+
+3.4 Bereavement Leave
+Employees may take up to 5 paid days for the death of an immediate family member (spouse, child, parent, sibling) and up to 2 paid days for extended family members.
+
+3.5 Public Holidays
+ABC observes 12 public holidays per year. The full holiday calendar is published each December on the HR portal. Employees required to work on a public holiday receive compensatory time off.
+
+SECTION 4: COMPENSATION AND PERFORMANCE
+4.1 Payroll
+Salaries are paid on the last working day of each month via direct bank transfer. Payslips are available on the HR portal. Employees should report any payroll discrepancy to payroll@abctech.example within 30 days.
+
+4.2 Performance Reviews
+Performance is reviewed twice per year: a mid-year check-in in July and an annual review in January. Reviews are based on goals set using the OKR framework, feedback from peers and managers, and demonstrated company values. Ratings are on a five-point scale: Needs Improvement, Developing, Meets Expectations, Exceeds Expectations, and Outstanding.
+
+4.3 Salary Increases and Promotions
+Salary adjustments are considered during the annual review cycle, effective April 1. Promotions require a manager nomination, a calibration review by the leadership team, and HR approval. Employees must typically spend at least 12 months in their current role before promotion consideration.
+
+4.4 Overtime
+Non-exempt employees are paid 1.5 times their hourly rate for approved overtime and 2 times for work on public holidays. Overtime must be approved in advance by a manager.
+
+SECTION 5: LEARNING AND DEVELOPMENT
+5.1 Learning Budget
+Each employee receives an annual learning budget of $1,500 for courses, certifications, conferences, and books. Requests are submitted through the HR portal and need manager approval. Employees who leave within 12 months of completing a company-funded certification may be required to repay a prorated amount.
+
+5.2 Mentorship Program
+New hires are paired with a mentor for their first six months. Employees with at least two years of tenure may volunteer as mentors.
+
+SECTION 6: SEPARATION
+6.1 Resignation
+Employees must provide 60 days' written notice of resignation after probation. Managers and above must provide 90 days' notice. ABC may waive the notice period at its discretion.
+
+6.2 Termination
+Termination may result from poor performance, misconduct, redundancy, or other legitimate business reasons. Except in cases of gross misconduct, employees will receive written notice and an opportunity to respond.
+
+6.3 Exit Process
+Departing employees must return all company property (laptop, badge, phone, documents), complete an exit interview with HR, and receive a final settlement within 30 days of their last working day, including unused annual leave payout.
+
+SECTION 7: GRIEVANCE PROCEDURE
+Employees with a workplace concern should first discuss it with their direct manager. If unresolved or inappropriate to raise with the manager, they may contact HR at hr@abctech.example or use the anonymous Ethics Hotline. HR will acknowledge a complaint within 3 business days and aim to resolve it within 30 days. Retaliation against anyone raising a concern in good faith is strictly prohibited.

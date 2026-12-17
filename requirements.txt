@@ -1,0 +1,30 @@
+# Core configuration
+python-dotenv>=1.0.1
+PyYAML==6.0.2
+
+# LangChain and model integrations
+langchain-core==0.3.10
+langchain-community==0.3.10
+langchain-text-splitters==0.3.2
+langchain-openai==0.2.8
+langchain-google-genai==2.0.5
+openai>=1.54.0,<2.0.0
+google-generativeai>=0.7.0,<1.0.0
+
+# Vector search, embeddings, and reranking
+faiss-cpu==1.16.1
+sentence-transformers==3.1.1
+
+# Document loading and text retrieval
+pypdf==5.1.0
+rank-bm25==0.2.2
+
+# Streamlit UI
+streamlit>=1.39.0,<2.0.0
+
+# Citation similarity and numeric operations
+numpy>=2.3.0,<3.0.0
+scikit-learn>=1.6.0,<2.0.0
+
+# Testing
+pytest>=8.0.0,<9.0.0

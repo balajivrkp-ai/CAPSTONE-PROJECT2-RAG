@@ -1,0 +1,75 @@
+ABC TECHNOLOGIES - COMPANY FAQs
+Last Updated: December 2026 | Maintained by: People & Culture Team
+
+GENERAL
+Q: What does ABC Technologies do?
+A: ABC Technologies builds cloud-based workflow automation software for mid-sized businesses. Our flagship product, ABCFlow, helps teams automate approvals, reporting, and customer onboarding.
+
+Q: When was the company founded and where is it headquartered?
+A: ABC was founded in 2014 and is headquartered in Austin, Texas. We have additional offices in London, Bangalore, and Toronto, and about 1,200 employees worldwide.
+
+Q: What are the office hours and locations?
+A: Offices are open Monday to Friday from 8:00 AM to 7:00 PM local time. Badge access is available 24/7 for employees. The Austin headquarters is at 500 Innovation Drive, Austin, TX.
+
+NEW EMPLOYEES
+Q: What should I expect on my first day?
+A: You will receive your laptop and badge, meet your manager and onboarding buddy, attend a welcome session with HR at 10:00 AM, and complete IT setup including MFA. Your first week includes product training and introductions to key teams.
+
+Q: How do I access my payslips and HR information?
+A: Log in to the HR Portal at hr.abctech.example using your company single sign-on credentials. You can view payslips, request leave, update personal details, and download tax documents.
+
+Q: Who is my onboarding buddy?
+A: Every new hire is assigned an onboarding buddy from a different team who helps with day-to-day questions during the first 90 days. Your buddy's name will be in your welcome email.
+
+TIME OFF AND WORK ARRANGEMENTS
+Q: How do I request time off?
+A: Submit a request in the HR Portal under "Time Off." Your manager will receive a notification and typically responds within 2 business days. Requests for more than 3 days should be made at least 2 weeks in advance.
+
+Q: Can I work from home?
+A: Yes. ABC follows a hybrid model requiring 3 office days per week for most roles. Many engineering and support roles have flexible arrangements. Check with your manager and the HR Handbook for details.
+
+Q: Can I work from another country temporarily?
+A: Short-term work abroad of up to 20 days per year may be approved for eligible roles, subject to tax, legal, and security review. Submit a request at least 30 days in advance via the HR Portal.
+
+EQUIPMENT AND TOOLS
+Q: How do I get technical support?
+A: Contact the IT Helpdesk at helpdesk@abctech.example, through the #it-help Slack channel, or by raising a ticket on the IT Service Portal. Hours are 8:00 AM to 8:00 PM, Monday to Friday.
+
+Q: Can I request a second monitor or other equipment?
+A: Yes. Each employee may request one additional monitor, a keyboard, and a mouse through the IT Service Portal. Specialized equipment requires manager approval.
+
+Q: What should I do if I suspect a phishing email?
+A: Do not click any links. Use the "Report Phishing" button in your email client and notify security@abctech.example if you already interacted with the message.
+
+EXPENSES AND TRAVEL
+Q: How do I submit an expense report?
+A: Use the Expense Tool (Expensify) and attach receipts for all items over $25. Submit within 30 days of the expense. Reimbursements are processed within 10 business days.
+
+Q: What is the travel policy?
+A: Book flights and hotels through the company travel portal. Economy class is standard for flights under 6 hours. Hotel rates are capped at $250 per night in major cities. Meals while traveling are reimbursed up to $75 per day.
+
+Q: Does ABC cover mobile phone costs?
+A: Employees who need a phone for work receive a $50 monthly reimbursement. Employees in sales and support on-call roles receive a company phone.
+
+CAREER AND GROWTH
+Q: Does ABC have a learning budget?
+A: Yes. Every employee has an annual learning budget of $1,500 for courses, books, certifications, and conferences. Submit requests through the HR Portal.
+
+Q: How do I apply for an internal role?
+A: Open roles are posted on the Internal Jobs Board. Employees need at least 12 months in their current role and a good performance rating, and should inform their manager before applying.
+
+Q: How often are performance reviews held?
+A: Twice a year: a mid-year check-in in July and a full annual review in January.
+
+CULTURE AND EVENTS
+Q: What company events does ABC hold?
+A: Events include a quarterly All-Hands meeting, an annual company retreat in September, a December holiday party, monthly team lunches, and hackathons held twice per year.
+
+Q: Does ABC support volunteering?
+A: Yes. Employees receive 3 paid volunteer days per year to support causes of their choice. ABC also matches charitable donations up to $1,000 per employee per year.
+
+Q: Are there employee resource groups (ERGs)?
+A: Yes. Current ERGs include Women in Tech, Pride@ABC, Parents Network, Black Professionals Network, and the Accessibility Alliance. Any employee can join, and ERGs receive an annual budget from the company.
+
+CONTACTS
+HR: hr@abctech.example | Benefits: benefits@abctech.example | IT Helpdesk: helpdesk@abctech.example | Security: security@abctech.example | Ethics: ethics@abctech.example | Payroll: payroll@abctech.example

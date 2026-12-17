@@ -1,0 +1,31 @@
+llm:
+  provider: "openai"            # options: openai | gemini
+  model_openai: "gpt-4o-mini"
+  model_gemini: "gemini-2.5-flash"
+  temperature: 0.3
+
+embedding:
+  openai_model: "text-embedding-3-small"      # dim = 1536
+  gemini_model: "models/text-embedding-004"   # dim = 768
+
+vectordb:
+  faiss_openai: "./data/embeddings/faiss_openai"
+  faiss_gemini: "./data/embeddings/faiss_gemini"
+
+retrieval:
+  top_k: 5
+
+hybrid:
+  k_semantic: 30       # how many from FAISS
+  k_sparse: 30         # how many from BM25
+  weights: [0.6, 0.4]  # [semantic_weight, sparse_weight]
+  normalize: true      # score normalization before fusion
+
+bm25:
+  k1: 1.5
+  b: 0.75
+
+reranking:
+  initial_k: 30
+  final_k: 5
+  cross_encoder_model: "cross-encoder/ms-marco-MiniLM-L6-v2"

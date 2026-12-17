@@ -1,0 +1,198 @@
+==========================================================
+                 [COMPANY NAME] - LEAVE POLICY
+==========================================================
+Policy Owner : Human Resources Department
+Effective    : [DD/MM/YYYY]
+Version      : 1.0
+Applies To   : All full-time and part-time employees
+Review Cycle : Annually
+
+----------------------------------------------------------
+1. PURPOSE
+----------------------------------------------------------
+This policy defines the types of leave available to employees,
+eligibility rules, and the procedure for applying and approving
+leave. It aims to support employee well-being and work-life
+balance while ensuring smooth business operations.
+
+----------------------------------------------------------
+2. SCOPE AND ELIGIBILITY
+----------------------------------------------------------
+- Applies to all permanent employees from the date of joining.
+- Probationary employees are eligible for leave on a pro-rata
+  basis, as specified under each leave type.
+- Contract and temporary staff are governed by their individual
+  contract terms, unless stated otherwise.
+- Leave year runs from 1 January to 31 December.
+
+----------------------------------------------------------
+3. TYPES OF LEAVE
+----------------------------------------------------------
+
+3.1 CASUAL LEAVE (CL)
+    Entitlement : 8 days per year
+    Purpose     : Short, unplanned personal needs
+    Rules       :
+      - Maximum 3 consecutive days at a time.
+      - Cannot be carried forward or encashed.
+      - Pro-rata for new joiners.
+
+3.2 EARNED / PRIVILEGE LEAVE (EL / PL)
+    Entitlement : 18 days per year (1.5 days per month)
+    Purpose     : Planned vacations and personal time off
+    Rules       :
+      - Apply at least 7 days in advance for 3+ days of leave.
+      - Maximum carry forward: 30 days.
+      - Encashment allowed on resignation or retirement for
+        unused balance, subject to company rules.
+      - Accrued after completion of probation.
+
+3.3 SICK LEAVE (SL)
+    Entitlement : 10 days per year
+    Purpose     : Illness, injury, or medical appointments
+    Rules       :
+      - Medical certificate required for absences of more
+        than 2 consecutive days.
+      - Cannot be encashed.
+      - Unused sick leave may be carried forward up to
+        15 days.
+
+3.4 MATERNITY LEAVE
+    Entitlement : 26 weeks (or as per applicable law)
+    Eligibility : Female employees who have completed the
+                  minimum service required by law
+    Rules       :
+      - Notice to HR at least 8 weeks before expected
+        delivery date.
+      - Additional leave for medical complications is
+        subject to a medical certificate.
+      - Work-from-home option may be considered after
+        maternity leave, subject to role and approval.
+
+3.5 PATERNITY LEAVE
+    Entitlement : 10 working days
+    Eligibility : Male employees, within 3 months of the
+                  child's birth or adoption
+    Rules       : Notice to HR in advance wherever possible.
+
+3.6 BEREAVEMENT LEAVE
+    Entitlement : 5 days per occurrence
+    Purpose     : Death of an immediate family member
+                  (spouse, child, parent, sibling,
+                  parent-in-law)
+    Rules       : May be extended with approval from HR.
+
+3.7 MARRIAGE LEAVE
+    Entitlement : 5 days (once during employment)
+    Rules       : Apply at least 2 weeks in advance.
+
+3.8 COMPENSATORY OFF (COMP-OFF)
+    Entitlement : 1 day off for each full day worked on a
+                  weekly off or public holiday
+    Rules       :
+      - Requires prior manager approval for the work done.
+      - Must be availed within 60 days of earning.
+      - Cannot be encashed.
+
+3.9 LOSS OF PAY (LOP) / UNPAID LEAVE
+    - Applicable when leave balance is exhausted or leave
+      is taken without approval.
+    - Salary is deducted proportionately for the period.
+    - Extended unpaid leave (over 30 days) requires
+      approval from the department head and HR.
+
+3.10 STUDY / EXAMINATION LEAVE
+    Entitlement : Up to 5 days per year
+    Rules       : Supporting documents (hall ticket,
+                  schedule) required.
+
+----------------------------------------------------------
+4. PUBLIC HOLIDAYS
+----------------------------------------------------------
+- The company observes 12 public holidays per year.
+- The holiday list is published by HR in December for the
+  following year.
+- Employees may choose up to 2 optional (floating) holidays
+  from the approved optional list.
+
+----------------------------------------------------------
+5. LEAVE SUMMARY TABLE
+----------------------------------------------------------
+Leave Type         Days/Year   Carry Fwd   Encashable
+-----------------  ---------   ---------   ----------
+Casual Leave            8         No          No
+Earned Leave           18         30 days     Yes
+Sick Leave             10         15 days     No
+Maternity              26 wks     N/A         N/A
+Paternity              10         N/A         N/A
+Bereavement             5         N/A         N/A
+Marriage                5         N/A         N/A
+Comp-Off              As earned   No          No
+Study Leave             5         No          No
+
+----------------------------------------------------------
+6. LEAVE APPLICATION PROCEDURE
+----------------------------------------------------------
+1. Submit the leave request through the HR portal / email to
+   your reporting manager.
+2. Manager reviews and approves or rejects within 2 working
+   days.
+3. HR updates the leave balance after approval.
+4. In emergencies, inform your manager by phone/message at
+   the earliest and regularise the leave within 3 working
+   days of returning.
+
+----------------------------------------------------------
+7. APPROVAL AUTHORITY
+----------------------------------------------------------
+- Up to 3 days     : Reporting Manager
+- 4 to 10 days     : Reporting Manager + Department Head
+- More than 10 days: Department Head + HR
+- Maternity / Paternity / Bereavement: HR
+
+----------------------------------------------------------
+8. GENERAL RULES
+----------------------------------------------------------
+- Leave is not an automatic right; approval depends on
+  business needs. Managers should avoid unreasonable denial.
+- Weekends or holidays falling within a continuous leave
+  period are counted as leave only if they are sandwiched
+  between leave days of the same type (sandwich rule),
+  as applied by HR.
+- Unauthorised absence for more than 3 consecutive days may
+  lead to disciplinary action.
+- Misuse of leave or submission of false documents may
+  result in disciplinary action.
+- Leave during notice period requires manager and HR
+  approval and may extend the notice period.
+- Employees must hand over pending work before going on
+  planned leave of 3 or more days.
+
+----------------------------------------------------------
+9. YEAR-END PROCESS
+----------------------------------------------------------
+- HR will publish leave balances in the first week of
+  January.
+- Carry-forward leave is credited automatically as per the
+  limits above.
+- Leave above the carry-forward limit lapses, except where
+  law or company discretion provides otherwise.
+
+----------------------------------------------------------
+10. POLICY REVIEW AND AMENDMENTS
+----------------------------------------------------------
+The company reserves the right to amend this policy as
+required by law or business needs. Employees will be
+notified of changes in writing.
+
+----------------------------------------------------------
+11. CONTACT
+----------------------------------------------------------
+For questions about this policy, contact:
+Human Resources Department
+Email : hr@[company].com
+Phone : [Extension / Number]
+
+==========================================================
+                    END OF POLICY DOCUMENT
+==========================================================

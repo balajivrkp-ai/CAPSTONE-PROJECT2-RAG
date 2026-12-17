@@ -1,0 +1,62 @@
+ABC TECHNOLOGIES - EMPLOYEE BENEFITS DOCUMENTATION
+Plan Year: January 1, 2026 - December 31, 2026 | Owner: Total Rewards Team
+
+SECTION 1: ELIGIBILITY AND ENROLLMENT
+1.1 Who Is Eligible
+Full-time employees are eligible for all benefits starting on the first day of the month following their start date. Part-time employees working 20 to 29 hours per week are eligible for health insurance and the retirement plan. Dependents include a legally married spouse or domestic partner and children up to age 26.
+
+1.2 Enrollment Periods
+New hires must enroll within 30 days of their start date. Open enrollment takes place from November 1 to November 15 each year. Outside of these windows, changes are only allowed after a qualifying life event such as marriage, divorce, birth or adoption of a child, or loss of other coverage. Employees must report qualifying events within 30 days.
+
+SECTION 2: HEALTH INSURANCE
+2.1 Medical Plans
+ABC offers three medical plan tiers through BlueHorizon Health:
+- Basic Plan: Employee premium of $50/month. Deductible $3,000. Out-of-pocket maximum $7,000. 70% coverage after deductible.
+- Standard Plan: Employee premium of $120/month. Deductible $1,500. Out-of-pocket maximum $5,000. 80% coverage after deductible.
+- Premium Plan: Employee premium of $220/month. Deductible $500. Out-of-pocket maximum $3,000. 90% coverage after deductible.
+ABC pays 85% of employee-only premiums and 70% of dependent premiums.
+
+2.2 Copays
+Primary care visit: $20 (Standard). Specialist visit: $40 (Standard). Emergency room: $250 (waived if admitted). Generic prescriptions: $10. Brand-name prescriptions: $35. Preventive care such as annual checkups and vaccinations is covered at 100% on all plans.
+
+2.3 Dental and Vision
+Dental coverage is provided through SmileCare. It covers 100% of preventive services, 80% of basic services such as fillings, and 50% of major services such as crowns, up to an annual maximum of $2,000. Vision coverage is provided through ClearView and includes one eye exam per year, $150 towards frames or contacts, and lens discounts.
+
+SECTION 3: RETIREMENT AND FINANCIAL BENEFITS
+3.1 401(k) Plan
+Employees may contribute from 1% to 75% of their pay, up to the IRS annual limit. ABC matches 100% of the first 4% of pay contributed and 50% of the next 2%, for a maximum company match of 5%. Matching contributions vest on a schedule: 33% after year one, 66% after year two, and 100% after year three. Employees are automatically enrolled at 5% after 60 days unless they opt out.
+
+3.2 Life and Disability Insurance
+ABC provides basic life insurance equal to 2x annual salary at no cost to the employee. Additional voluntary life coverage can be purchased up to 5x salary. Short-term disability pays 60% of salary for up to 12 weeks. Long-term disability pays 60% of salary after a 90-day waiting period and is fully company-paid.
+
+3.3 Health Savings Account (HSA) and FSA
+Employees on the Basic plan may open an HSA, and ABC contributes $500 per year ($1,000 for family coverage). Flexible Spending Accounts are available for medical expenses (up to $3,200) and dependent care (up to $5,000) on a pre-tax basis. FSA funds not used by year end are forfeited, with a $640 carryover allowed for medical FSA.
+
+3.4 Employee Stock Purchase Plan (ESPP)
+Employees may purchase company stock at a 15% discount through payroll deductions of 1% to 10% of salary. Purchase periods occur every six months, in May and November. Employees must have 6 months of service to participate.
+
+SECTION 4: WELLNESS AND LIFESTYLE BENEFITS
+4.1 Wellness Allowance
+Employees receive $600 per year for gym memberships, fitness classes, or wellness apps. Receipts must be submitted within 60 days of purchase through the expense system.
+
+4.2 Mental Health Support
+ABC provides free access to the Employee Assistance Program (EAP), offering 8 free confidential counseling sessions per issue per year for employees and household members. Additionally, a meditation app subscription is provided at no cost.
+
+4.3 Commuter Benefits
+Employees may set aside up to $315 per month pre-tax for public transit and $315 per month for parking. Employees who cycle to the office receive a $30 monthly bike commuting stipend.
+
+4.4 Home Office Stipend
+Remote and hybrid employees receive a one-time $500 stipend to set up a home office and a $50 monthly internet and phone reimbursement.
+
+SECTION 5: FAMILY AND OTHER BENEFITS
+5.1 Family Support
+ABC offers up to $5,000 in lifetime fertility and adoption assistance. Backup childcare is available for up to 10 days per year through CareBridge at a subsidized rate. New parents receive a gradual return-to-work option, with a 4-week reduced schedule at full pay.
+
+5.2 Employee Referral Bonus
+Employees who refer a candidate who is hired and stays for 6 months receive a $2,500 bonus ($4,000 for engineering and data roles).
+
+5.3 Service Awards
+Employees receive recognition awards at 1, 3, 5, and 10 years of service, including additional paid days off: 1 extra day at 3 years, 2 days at 5 years, and a 4-week paid sabbatical at 10 years.
+
+SECTION 6: HOW TO MANAGE YOUR BENEFITS
+Employees can enroll, view coverage, and update beneficiaries on the Benefits Portal at benefits.abctech.example. For questions, contact the Benefits Team at benefits@abctech.example or call the Benefits Helpline at 1-800-555-0142, Monday to Friday, 9:00 AM to 5:00 PM. Claims questions should be directed to the insurance carrier using the number on the member ID card.
