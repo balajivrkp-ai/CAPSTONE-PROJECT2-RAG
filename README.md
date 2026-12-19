@@ -1,8 +1,12 @@
-# CAPSTONE-PROJECT2-RAG
-
 # Employee Knowledge Assistant
 
-The Employee Knowledge Assistant is a local Retrieval-Augmented Generation (RAG) application for answering employee-policy questions. It uses Streamlit for the chat interface, combines dense FAISS and sparse BM25 retrieval, reranks candidate passages with a cross-encoder, and generates grounded responses using OpenAI or Google Gemini.
+The Employee Knowledge Assistant is a local Retrieval-Augmented Generation
+(RAG) application for answering employee-policy questions. It uses Streamlit
+for the chat interface, combines dense FAISS and sparse BM25 retrieval, reranks
+candidate passages with a cross-encoder, and generates grounded responses using
+OpenAI or Google Gemini. Policy documents and FAISS indexes are stored locally,
+while document text is sent to the configured provider for embeddings and
+question context is sent for answer generation.
 
 The system supports employee policy documents in text and PDF formats, keeps separate chat sessions, maintains optional in-session conversation memory, and adds a source list to generated answers when retrieved documents match the response.
 
@@ -21,7 +25,6 @@ The system supports employee policy documents in text and PDF formats, keeps sep
 - Automatic FAISS index creation when an index is missing
 - Manual FAISS index reset from the Streamlit sidebar
 - Visible UI errors for initialization, query-memory, retrieval, and LLM failures
-- A BM25 retrieval evaluation helper and representative regression test
 
 ## Architecture
 
@@ -32,7 +35,7 @@ User Question
 Streamlit Chat UI
       |
       v
-Follow-up Query Resolution
+Optional Follow-up Query Resolution
       |
       v
 Hybrid Retriever
@@ -63,116 +66,24 @@ FAISS Semantic Retrieval    BM25 Keyword Retrieval
 2. `RecursiveCharacterTextSplitter` creates overlapping chunks.
 3. FAISS retrieves semantically similar chunks.
 4. BM25 retrieves relevant chunks using tokenized keyword matching.
-5. Dense and sparse results are normalized and fused using configured weights.
+5. The hybrid retriever assigns rank-based scores to FAISS results, normalizes
+   the dense and BM25 scores, and fuses them using configured weights.
 6. The cross-encoder reranks candidate chunks by `(query, document)` relevance.
 7. The final chunks become grounded context for the selected LLM.
 8. The citation engine uses TF-IDF similarity to select relevant source filenames for a `Sources` list.
 
 ## Setup
 
-### Prerequisites
-
-- Python 3.10 or later
-- One supported LLM provider:
-  - OpenAI
-  - Google Gemini
-
-### Installation
-
-Clone or open the project, then create and activate a virtual environment:
-
-```bash
-python -m venv myenv
-source myenv/bin/activate
-```
-
-For Windows PowerShell:
-
-```powershell
-python -m venv myenv
-.\myenv\Scripts\Activate.ps1
-```
-
-Install the dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-### Configure API credentials
-
-Create a `.env` file in the project root.
-
-For OpenAI:
-
-```dotenv
-OPENAI_API_KEY=your-openai-api-key
-```
-
-For Gemini:
-
-```dotenv
-GOOGLE_API_KEY=your-gemini-api-key
-```
-
-The active provider and model settings are read from `config.yaml`:
-
-```yaml
-llm:
-  provider: "openai"
-  model_openai: "gpt-4o-mini"
-  model_gemini: "gemini-2.5-flash"
-  temperature: 0.3
-```
-
-Set `provider` to `openai` or `gemini`. Restart the app after changing providers.
-
-### Data setup
-
-Place employee policy documents inside:
-
-```text
-data/raw/employee_policies/
-```
-
-Supported document formats:
-
-- `.txt`
-- `.pdf`
-
-The application creates provider-specific FAISS indexes under:
-
-```text
-data/embeddings/faiss_employee_policies_openai/
-data/embeddings/faiss_employee_policies_gemini/
-```
-
-## Running the app
-
-From the project root:
-
-```bash
-streamlit run employee_chat_app.py
-```
-
-The app is usually available at:
-
-```text
-http://localhost:8501
-```
-
-You can also run the Streamlit module directly:
-
-```bash
-streamlit run employee_assistant/ui/streamlit_app.py
-```
+> **Getting started:** Follow [SETUP.md](SETUP.md) for prerequisites,
+> environment creation, API credentials, provider selection, running the app,
+> and troubleshooting.
 
 ## Jupyter notebook walkthrough
 
 Open `Employee_Knowledge_Assistant_RAG_Walkthrough.ipynb` from the project
 root using the project's Python environment. Run its cells in order to inspect
 document loading, hybrid retrieval, reranking, optional conversation memory,
-grounded answer generation, citations, and the BM25 evaluation example.
+grounded answer generation, and citations.
 
 The notebook uses existing modules from `employee_assistant`; it does not
 reimplement the pipeline. Cells that build an embedding index, rewrite a
@@ -185,40 +96,44 @@ before running those cells.
 ```text
 CAPSTONE-PROJECT2-RAG/
 |
+├── .env.example
+├── .gitignore
 ├── employee_chat_app.py
 ├── Employee_Knowledge_Assistant_RAG_Walkthrough.ipynb
+├── README.md
+├── SETUP.md
 ├── config.yaml
 ├── requirements.txt
-├── readme_employee_chat.md
 ├── tests/
-|   ├── conftest.py                  # Makes project imports available to pytest
-|   └── test_retrieval_evaluation.py # BM25 retrieval evaluation
+|   ├── conftest.py
+|   ├── test_citations.py
+|   ├── test_config_and_faiss.py
+|   ├── test_document_loader.py
+|   ├── test_logic.py
+|   └── test_retrieval.py
 |
 ├── data/
 |   ├── raw/
-|   |   └── employee_policies/       # TXT and PDF policy documents
+|   |   └── employee_policies/
+|   |       ├── benefits_documentation.txt
+|   |       ├── company_faqs.txt
+|   |       ├── leave_policy.txt
+|   |       └── travel_policy.pdf
 |   └── embeddings/                  # Generated FAISS indexes
 |
 └── employee_assistant/
-    ├── __init__.py                  # Marks the root package
-    ├── evaluation.py                # Top-k retrieval metrics
     ├── application/
-    |   ├── __init__.py
     |   └── logic.py                 # RAG orchestration and LLM setup
     ├── generation/
-    |   ├── __init__.py
     |   └── citations.py             # Source filename attribution
     ├── ingestion/
-    |   ├── __init__.py
     |   └── document_loader.py       # TXT/PDF loading and chunking
     ├── retrieval/
-    |   ├── __init__.py
     |   ├── faiss.py                 # Dense vector retrieval
     |   ├── bm25.py                  # Sparse keyword retrieval
     |   ├── hybrid.py                # Score fusion and deduplication
     |   └── reranker.py              # Cross-encoder reranking
     └── ui/
-        ├── __init__.py
         └── streamlit_app.py         # Chat interface and session management
 ```
 
@@ -334,16 +249,41 @@ Use this after changing policy documents, embeddings, or the embedding provider.
 - Explain the employee policy for parental leave.
 - What happens to unused paid leave at the end of the year?
 
+### BM25-friendly examples
+
+For BM25 searches against `leave_policy.txt`, use the leave names, abbreviations,
+and rule terms as they appear in the document:
+
+- How many casual leave (CL) days are available per year, and can they be carried forward?
+- What is the earned/privilege leave (EL/PL) entitlement and carry-forward limit?
+- When can unused earned leave be encashed?
+- How many sick leave (SL) days may be carried forward?
+- What is the comp-off entitlement, and when must it be used?
+- What documents are required for study/examination leave?
+- How does the sandwich rule affect leave over weekends or public holidays?
+- Who approves leave requests of more than 10 days?
+
+Useful leave-policy keywords include **casual leave (CL)**, **earned/privilege
+leave (EL/PL)**, **sick leave (SL)**, **carry forward**, **encashment**,
+**pro-rata**, **maternity leave**, **paternity leave**, **bereavement leave**,
+**comp-off**, **loss of pay (LOP)**, **study/examination leave**, **floating
+holidays**, **medical certificate**, **sandwich rule**, **HR portal**, and
+**notice period**.
+
+Matching these document-specific terms can help BM25 retrieve relevant chunks.
+There is no BM25-only mode: non-greeting questions use hybrid FAISS and BM25
+retrieval before reranking.
+
 ## Grounding behavior
 
-The application instructs the LLM to answer only from the provided context and conversation history. If the answer is not present in the retrieved documents, the model is instructed to say that it does not know.
+The application instructs the LLM to answer only using the provided context and conversation history. If the answer is not present, it responds: “I couldn't find this information in the available documents.”
 
 The citation engine compares answer sentences with retrieved chunks using
 TF-IDF cosine similarity and appends matching filenames under `Sources`.
 This is document-level attribution, not a guarantee that every answer claim is
 fully supported by the cited document. Review the original policy for important
-or legal decisions. If there are no retrieved documents, no source list is
-added.
+or legal decisions. A source list is omitted if there are no retrieved
+documents or no sentence matches a source above the similarity threshold.
 
 ## Error handling
 
@@ -395,27 +335,15 @@ Streamlit page displays an error when initialization fails.
 
 ## Notes
 
-This project is designed as a local, modular RAG learning and demonstration application. It provides source-grounded answers and an inspectable retrieval pipeline while keeping the policy documents and generated vector indexes in the project workspace.
+This project is designed as a local, modular RAG learning and demonstration application. It provides source-grounded answers and an inspectable retrieval pipeline. Policy documents and generated vector indexes remain in the project workspace, but document text is sent to the configured embedding and LLM providers as needed.
 
-## Tests and retrieval evaluation
+## Tests
 
 Run the complete test suite from the project root:
 
 ```bash
-pytest -q
+python -m pytest -q
 ```
-
-Run only the retrieval evaluation test:
-
-```bash
-pytest -q tests/test_retrieval_evaluation.py
-```
-
-The evaluation uses three representative questions and checks whether expected
-source filenames appear in the BM25 top 5. On the included policy files, the
-observed result was **Recall@5 83.3%** and **hit rate 100%**. This is a small
-retrieval regression check; it does not evaluate the FAISS/hybrid pipeline,
-LLM answer correctness, citation precision, or hallucination rate end to end.
 
 ## Known limitations
 

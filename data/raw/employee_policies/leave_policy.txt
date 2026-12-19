@@ -105,6 +105,9 @@ balance while ensuring smooth business operations.
     Entitlement : Up to 5 days per year
     Rules       : Supporting documents (hall ticket,
                   schedule) required.
+3.11 Other Leaves/ Festival Leaves
+
+    These leaves vary based on the Govt holiday list.
 
 ----------------------------------------------------------
 4. PUBLIC HOLIDAYS
